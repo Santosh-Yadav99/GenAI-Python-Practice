@@ -24,7 +24,6 @@ def celsius_to_fahrenheit(celsius):
     # Return the Fahrenheit value.
 
     C = celsius
-
     F = (C * 9 / 5) + 32
 
     return F
