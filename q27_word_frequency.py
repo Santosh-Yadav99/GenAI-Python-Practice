@@ -35,7 +35,6 @@ def word_frequency(sentence):
         else:
             word_count[word] = 1
 
-
     return word_count
 
     

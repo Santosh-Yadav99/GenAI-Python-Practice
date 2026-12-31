@@ -27,10 +27,7 @@ def unique_values(numbers):
     for num in numbers:
         if num not in unique:
             unique.append(num)
-
-   
-            
-            
+    
 
 
     return unique

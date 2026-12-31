@@ -30,8 +30,6 @@
 
 def sort_students_by_marks(students):
     # Return students sorted by marks from highest to lowest.
-
-    
     n = len(students)
 
     for i in range(n):
