@@ -40,6 +40,9 @@ def chatbot_response(user_input):
     
     elif "python" in user_input:
             return "Python is a programming language"
+
+    elif "genai" in user_input:
+        return "GenAI is used to generate new content"
                 
     elif "bye" in user_input:
         return "Goodbye! have a great day."
@@ -60,6 +63,10 @@ class Main:
 
             if "bye" in message:
                 break
+            with open("chat_history.txt", 'a') as file:
+                file.write(f"You: {message}\n")
+                file.write(f"Bot:{reply}\n")
+                
 
         
 

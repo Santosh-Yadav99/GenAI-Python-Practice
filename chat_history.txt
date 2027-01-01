@@ -1,0 +1,30 @@
+You: hi
+Bot:Bot: Hi Santosh How can i help you?
+You: python
+Bot:Python is a programming language
+You: hi
+Bot:Bot: Hi Santosh How can i help you?
+You: genai
+Bot:GenAI is used to generate new content
+You: genai
+Bot:GenAI is used to generate new content
+You: hi
+Bot:Bot: Hi Santosh How can i help you?
+You: python
+Bot:Python is a programming language
+You: genai
+Bot:GenAI is used to generate new content
+You: java
+Bot:Sorry! i dont understand that.
+You: i
+Bot:Sorry! i dont understand that.
+You: hi
+Bot:Bot: Hi Santosh How can i help you?
+You: hello
+Bot:Bot: Hi Santosh How can i help you?
+You: python
+Bot:Python is a programming language
+You: java
+Bot:Sorry! i dont understand that.
+You: genai
+Bot:GenAI is used to generate new content
