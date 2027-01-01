@@ -26,10 +26,6 @@ def fetch_user(url):
     respose = requests.get(url)
     return respose
 
- 
-
-    
-
 
 class Main:
     def run(self):
